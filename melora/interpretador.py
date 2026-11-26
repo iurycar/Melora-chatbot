@@ -1,8 +1,8 @@
 import random
-from organizador import organizar, chat_avancado
-from treinar import termos_chaves, respostas_termos
+from melora.organizador import organizar, chat_avancado
+from melora.treinar import termos_chaves, respostas_termos
 
-def interpretar(mensagem, usuario, modo_chat):
+def interpretar(mensagem, usuario, modo_chat, arquivos_caminho="/dados/"):
     
     # Modo avançado do chat, envia a mensagem para ser trata pelo Gemini
     if modo_chat == 'avancado':

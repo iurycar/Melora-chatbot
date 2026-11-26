@@ -1,0 +1,7 @@
+flask
+flask-cors
+python-dotenv
+polars
+openpyxl
+google-generativeai
+psycopg2-binary

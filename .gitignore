@@ -1,14 +1,3 @@
 .env
-treinamento.txt
-__pycache__/interpretador.cpython-311.pyc
-__pycache__/organizador.cpython-311.pyc
-__pycache__/treinar.cpython-311.pyc
-dados/Desafio Número 1_Projeto 3 - Exportado.xlsx
-dados/Desafio Número 1_Projeto 4 - Exportado.xlsx
-dados/Desafio Número 1_Projeto 5 - Exportado.xlsx
-dados/Desafio Número 1_Projeto 6 - Exportado.xlsx
-dados/Desafio Número 1_Projeto 7 - Exportado.xlsx
-dados/Desafio Número 1_Projeto 8 - Exportado.xlsx
-dados/Desafio Número 1_Projeto 9 - Exportado.xlsx
-dados/Desafio Número 1_Projeto 10 - Exportado.xlsx
-dados/Teste3.xlsx
+.venv
+__pycache__/
